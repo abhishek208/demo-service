@@ -1,0 +1,4 @@
+jobs:
+  - name: Build
+    file: build.groovy
+    env: dev
